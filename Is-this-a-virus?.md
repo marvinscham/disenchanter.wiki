@@ -33,3 +33,5 @@ Then you can either:
 - Run `disenchanter.rb` yourself (Requires installing [Ruby](https://www.ruby-lang.org/))
 
 - Build the executable yourself – I used [Ocra](https://github.com/larsch/ocra) with the config provided in [`build.cmd`](https://github.com/marvinscham/disenchanter/blob/main/build.cmd)
+
+Keep in mind that the self-update functionality will still retrieve newly released versions of the pre-built executable from GitHub. This requires your explicit consent, though.
