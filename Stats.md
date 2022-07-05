@@ -2,6 +2,8 @@
 
 Thank you very much for your submissions!
 
+![Downloads](https://img.shields.io/github/downloads/marvinscham/disenchanter/total)
+
 ![Stat Submissions](https://img.shields.io/badge/dynamic/json?color=purple&label=stat%20submissions&query=%24%5B%3A1%5D.submissions&url=https%3A%2F%2Fchecksch.de%2Fhook%2Fdisenchanter.php)
 ![Actions](https://img.shields.io/badge/dynamic/json?color=purple&label=actions%20performed&query=%24%5B%3A1%5D.actions&url=https%3A%2F%2Fchecksch.de%2Fhook%2Fdisenchanter.php)
 ![Time Saved](https://img.shields.io/badge/dynamic/json?color=purple&label=time%20saved&query=%24%5B%3A1%5D.hours_saved&url=https%3A%2F%2Fchecksch.de%2Fhook%2Fdisenchanter.php&suffix=%20hours)
