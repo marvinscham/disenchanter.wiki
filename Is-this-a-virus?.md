@@ -8,7 +8,7 @@ As the script is written in Ruby, it needs Ruby to run. Unless you're a Ruby dev
 
 The executable contains the means to create a temporary Ruby environment for the duration of the script run so you don't need to install Ruby.
 
-Creating temporary files is an indicator for trojan-like behavior, which is the reason for the executable being detected as potentially malicious.
+Creating temporary files is an indicator for trojan-like behavior, which is the reason the executable is being detected as potentially malicious.
 
 **Known false positives in Windows Defender**:
 
