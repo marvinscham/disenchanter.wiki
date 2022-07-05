@@ -1,6 +1,6 @@
 At the end of the script you're asked to contribute your (anonymous) stats to the [Global Stats](https://github.com/marvinscham/disenchanter/wiki/Stats).
 
-This step is **completely optional** and easy to decline but I'd like to encourage you to contribute as it helps me as a dev.
+This step is **completely optional** and easy to decline but I'd like to encourage you to contribute as it helps me as a developer.
 
 This information is generated per script run and saved as a tuple in a database on [my server](https://checksch.de/hook/disenchanter.php).
 
